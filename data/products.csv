@@ -1,0 +1,11 @@
+ProductID,ProductName,Category
+P001,Artemether-Lumefantrine,Antimalarial
+P002,Amoxicillin,Antibiotic
+P003,Paracetamol,Analgesic
+P004,Oxytocin,Maternal Health
+P005,Ceftriaxone,Antibiotic
+P006,Metronidazole,Antibiotic
+P007,Albendazole,Antiparasitic
+P008,Insulin,Chronic Care
+P009,Pentavalent Vaccine,Vaccine
+P010,ORS Sachets,Pediatric
